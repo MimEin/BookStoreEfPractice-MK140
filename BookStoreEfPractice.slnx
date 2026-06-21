@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Data/">
+    <Project Path="BookStoreEfPractice.Data/BookStoreEfPractice.Data.csproj" />
+  </Folder>
+  <Folder Name="/Domain/">
+    <Project Path="BookStoreEfPractice.Domain/BookStoreEfPractice.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Services/">
+    <Project Path="BookStoreEfPractice.Services/BookStoreEfPractice.Services.csproj" />
+  </Folder>
+  <Project Path="BookStoreEfPractice.Api/BookStoreEfPractice.Api.csproj" />
+</Solution>

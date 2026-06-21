@@ -1,0 +1,6 @@
+@BookStoreEfPractice.Api_HostAddress = http://localhost:5073
+
+GET {{BookStoreEfPractice.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
